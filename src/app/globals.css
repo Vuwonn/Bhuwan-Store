@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  background-color: #f8f9fa;
+}
+
+.brand-orange {
+  background-color: #f15a24;
+}
+
+.brand-orange-text {
+  color: #f15a24;
+}
